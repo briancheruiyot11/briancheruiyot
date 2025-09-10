@@ -47,3 +47,7 @@ body {
 .neon-pulse {
   animation: neonPulse 3s ease-in-out infinite;
 }
+
+html, body {
+  overflow-x: hidden;
+}

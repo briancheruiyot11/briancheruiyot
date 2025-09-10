@@ -7,7 +7,7 @@ import Contact from '../components/Contact';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen overflow-x-hidden">
       <Hero />
       <About />
       <Education />
