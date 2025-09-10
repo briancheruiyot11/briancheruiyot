@@ -66,7 +66,7 @@ export default function Projects() {
       category: 'Mobile App',
       tech: ['Flutter', 'Dart', 'Android'],
       demo: 'https://drive.google.com/file/d/13yekG0bTV5GJnojq7feHfxbrbjLcIzBI/view',
-      image: 'https://api.microlink.io/?url=https://drive.google.com/file/d/13yekG0bTV5GJnojq7feHfxbrbjLcIzBI/view&screenshot=true&meta=false&embed=screenshot.url&scale=2&viewport.isMobile=false&viewport.width=1200',
+      image: '/images/wakulima.jpg',
     },
     {
       id: 8,

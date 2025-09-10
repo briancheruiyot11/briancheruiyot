@@ -3,6 +3,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ConstellationBackground from "../components/Constellation";
 import Preloader from "../components/Preloader"; // Client component
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata = {
   title: "Brian's Personal Website",

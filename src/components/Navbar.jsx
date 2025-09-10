@@ -1,18 +1,32 @@
 'use client';
 
-import { useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
+import { useState, useEffect, useRef } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const menuRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  // Close menu if clicked outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (menuRef.current && !menuRef.current.contains(event.target)) {
+        setIsOpen(false);
+      }
+    };
+    if (isOpen) {
+      document.addEventListener('mousedown', handleClickOutside);
+    }
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [isOpen]);
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
@@ -31,13 +45,14 @@ export default function Navbar() {
     { name: 'Contact', id: 'contact' },
   ];
 
-  /** Mobile menu: dropdown under hamburger */
+  /** Mobile menu: floating dropdown under hamburger */
   const renderMobileMenu = () => (
     <motion.div
+      ref={menuRef}
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -10 }}
-      className="md:hidden bg-black/90 backdrop-blur-md rounded-lg mt-2 p-4 absolute right-4"
+      className="md:hidden bg-black/90 backdrop-blur-md rounded-lg mt-2 p-4 absolute right-2 left-2 shadow-lg"
     >
       {navItems.map((item) => (
         <button
@@ -64,7 +79,7 @@ export default function Navbar() {
           {/* Logo */}
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="text-2xl font-bold glow-text cursor-pointer"
+            className="text-2xl font-bold glow-text cursor-pointer text-white"
             onClick={() => scrollToSection('hero')}
           >
             Brian Cheruiyot
@@ -97,7 +112,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Navigation */}
-        {isOpen && renderMobileMenu()}
+        <AnimatePresence>{isOpen && renderMobileMenu()}</AnimatePresence>
       </div>
     </motion.nav>
   );
