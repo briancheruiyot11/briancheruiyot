@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #de2323;
   --foreground: #171717;
 }
 
@@ -24,3 +24,27 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@keyframes neonPulse {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 10px #00e5ff)
+            drop-shadow(0 0 20px #00e5ff);
+  }
+  50% {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 20px #9b5de5)
+            drop-shadow(0 0 40px #9b5de5);
+  }
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 10px #00e5ff)
+            drop-shadow(0 0 20px #00e5ff);
+  }
+}
+
+.neon-pulse {
+  animation: neonPulse 3s ease-in-out infinite;
+}
+
+
