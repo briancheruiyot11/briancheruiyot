@@ -85,13 +85,13 @@ export default function About() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-5xl font-bold glow-text mb-10 relative inline-block">
+          <h2 className="text-3xl md:text-5xl font-bold text-white glow-text mb-10 relative inline-block">
             About Me
             <motion.span
               className="absolute left-1/2 -bottom-3 w-24 h-1 -translate-x-1/2 bg-gradient-to-r from-purple-500 via-cyan-400 to-blue-500 rounded-full shadow-lg shadow-cyan-400/50"
               animate={{ scaleX: [1, 1.1, 1] }}
-              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-              style={{ transformOrigin: "center" }}
+              transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
+              style={{ transformOrigin: 'center' }}
             />
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
