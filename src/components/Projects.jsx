@@ -89,7 +89,7 @@ export default function Projects() {
           viewport={{ once: true }}
           className="text-center mb-16 cursor-default"
         >
-          <h2 className="text-4xl md:text-6xl font-bold glow-text mb-6 cursor-pointer">
+          <h2 className="text-4xl md:text-6xl font-bold text-white glow-text mb-6 cursor-pointer">
             My Projects
           </h2>
 
