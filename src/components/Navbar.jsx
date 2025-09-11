@@ -64,7 +64,7 @@ export default function Navbar() {
           {/* Logo */}
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="text-2xl font-bold glow-text cursor-pointer"
+            className="text-2xl font-bold text-white glow-text cursor-pointer"
             onClick={() => scrollToSection('hero')}
           >
             Brian Cheruiyot
