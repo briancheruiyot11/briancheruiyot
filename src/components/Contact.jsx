@@ -92,7 +92,7 @@ export default function Contact() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-6xl font-bold glow-text mb-6">
+          <h2 className="text-4xl md:text-6xl font-bold text-white glow-text mb-6">
             Get In Touch
           </h2>
 
