@@ -21,28 +21,24 @@ export default function Education() {
       details:
         "Focused on software engineering, web development, and building real-world applications with modern technologies.",
     },
-
-    // ✅ Professional Certifications block
     {
       id: 1.5,
-      degree: "Professional Certifications (8)",
+      degree: "Professional Certifications (7)",
       school: "AMI (Business)",
       year: "2025 - Ongoing",
       details:
         "Earned professional certifications in business, leadership, and AI skills development.",
       certificates: [
-        { name: "Self-Management", url: "/images/certificate_1.pdf" },
-        { name: "Communication", url: "/images/certificate_2.pdf" },
-        { name: "Entrepreneurship", url: "/images/certificate_3.pdf" },
-        { name: "Influencing Others", url: "/images/certificate_4.pdf" },
-        { name: "Setting Goals for Success", url: "/images/certificate_5.pdf" },
-        { name: "Problem Solving", url: "/images/certificate_6.pdf" },
-        { name: "Performance Management", url: "/images/certificate_7.pdf" },
-        { name: "Emotional Intelligence", url: "/images/certificate_8.pdf" },
+        { name: "Self-Management", url: "/certificate_1.pdf" },
+        { name: "Communication", url: "/certificate_2.pdf" },
+        { name: "Entrepreneurship", url: "/certificate_3.pdf" },
+        { name: "Influencing Others", url: "/certificate_4.pdf" },
+        { name: "Setting Goals for Success", url: "/certificate_5.pdf" },
+        { name: "Performance Management", url: "/certificate_6.pdf" },
+        { name: "Emotional Intelligence", url: "/certificate_7.pdf" },
       ],
       isCertificateBlock: true,
     },
-
     {
       id: 2,
       degree: "Diploma in Information Communication Technology (ICT)",
@@ -60,10 +56,7 @@ export default function Education() {
   ];
 
   return (
-    <section
-      id="education"
-      className="relative py-20 text-white overflow-hidden"
-    >
+    <section id="education" className="relative py-20 text-white overflow-hidden">
       <ConstellationBackground />
 
       <div className="max-w-5xl mx-auto px-6 relative z-10">
@@ -117,12 +110,13 @@ export default function Education() {
                   {school.isCertificateBlock && (
                     <button
                       onClick={() => toggleCertificates(school.id)}
-                      className="ml-3 p-1 rounded-md hover:bg-purple-600 transition"
+                      className="ml-3 p-2 rounded-full border border-purple-400 bg-purple-700/30 hover:bg-purple-600 transition flex items-center justify-center w-9 h-9 cursor-pointer"
+                      title="Show certificates"
                     >
                       {openId === school.id ? (
-                        <ChevronUp className="w-5 h-5 text-purple-300" />
+                        <ChevronUp className="w-5 h-5 text-purple-200" />
                       ) : (
-                        <ChevronDown className="w-5 h-5 text-purple-300" />
+                        <ChevronDown className="w-5 h-5 text-purple-200" />
                       )}
                     </button>
                   )}
@@ -131,7 +125,7 @@ export default function Education() {
                 <p className="text-sm text-gray-300 mb-2">{school.year}</p>
                 <p className="text-gray-200">{school.details}</p>
 
-                {/* Dropdown Certificates as Cards */}
+                {/* Dropdown Certificates */}
                 <AnimatePresence>
                   {school.isCertificateBlock && openId === school.id && (
                     <motion.div
