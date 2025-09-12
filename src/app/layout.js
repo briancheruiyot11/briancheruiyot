@@ -3,7 +3,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ConstellationBackground from "../components/Constellation";
 import Preloader from "../components/Preloader"; // Client component
-import { Analytics } from "@vercel/analytics/next";
+import { Analytics } from "@vercel/analytics/react"; // ✅ Corrected import
 
 export const metadata = {
   title: "Brian's Personal Website",
@@ -39,6 +39,9 @@ export default function RootLayout({ children }) {
           <main className="relative z-10">{children}</main>
           <Footer />
         </div>
+
+        {/* ✅ Added Analytics at the bottom of <body> */}
+        <Analytics />
       </body>
     </html>
   );
