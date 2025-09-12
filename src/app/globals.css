@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import 'animate.css';
 
 :root {
   /* CHANGED: was #de2323 (bright red) */

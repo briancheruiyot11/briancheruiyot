@@ -2,10 +2,10 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Send, Mail, Phone, MapPin, Github, Linkedin, Twitter } from 'lucide-react';
+import { Send, Mail, Phone, MapPin, Github, Linkedin, Instagram } from 'lucide-react'; 
 import emailjs from '@emailjs/browser';
 import { SiX } from "react-icons/si"; // X icon
-
+import Swal from 'sweetalert2'; // ✅ SweetAlert2
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -24,7 +24,14 @@ export default function Contact() {
     e.preventDefault();
 
     if (!formData.name || !formData.email || !formData.message) {
-      alert('Please fill in all required fields');
+      Swal.fire({
+        title: '⚠️ Missing Info',
+        text: 'Please fill in all required fields.',
+        icon: 'warning',
+        confirmButtonColor: '#fbbf24',
+        background: '#1f2937',
+        color: '#e5e7eb',
+      });
       return;
     }
 
@@ -47,11 +54,31 @@ export default function Contact() {
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
       );
 
-      alert('Message sent! Thank you for reaching out.');
+      // ✅ Success popup
+      Swal.fire({
+        title: 'Message Sent!',
+        html: 'Thank you for reaching out. I’ll get back to you soon!<br/>~ Brian ~',  
+        icon: 'success',
+        confirmButtonColor: '#8b5cf6',
+        background: '#1f2937',
+        color: '#e5e7eb',
+        showClass: { popup: 'animate__animated animate__fadeInDown' },
+        hideClass: { popup: 'animate__animated animate__fadeOutUp' },
+      });
+
       setFormData({ name: '', email: '', subject: '', message: '' });
     } catch (error) {
       console.error(error);
-      alert('Oops! Something went wrong. Please try again.');
+
+      // ❌ Error popup
+      Swal.fire({
+        title: 'Oops!',
+        text: 'Something went wrong. Please try again later.',
+        icon: 'error',
+        confirmButtonColor: '#f43f5e',
+        background: '#1f2937',
+        color: '#e5e7eb',
+      });
     }
 
     setIsSubmitting(false);
@@ -82,6 +109,7 @@ export default function Contact() {
     { icon: Github, name: 'GitHub', href: 'https://github.com/briancheruiyot11', color: '#ffffff' },
     { icon: Linkedin, name: 'LinkedIn', href: 'https://www.linkedin.com/in/brian-cheruiyot-360644323/', color: '#0077b5' },
     { icon: SiX, name: 'X', href: 'https://x.com/BrianCheru3', color: "#ffffff" },
+    { icon: Instagram, name: 'Instagram', href: 'https://www.instagram.com/_brio11_/', color: '#E1306C' },
   ];
 
   return (

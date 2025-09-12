@@ -1,6 +1,6 @@
 "use client";
 
-import { Github, Linkedin, Twitter, Heart } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 import { SiX } from "react-icons/si"; // X icon
 import { FaHeart } from "react-icons/fa";
@@ -22,10 +22,10 @@ export default function Footer() {
       color: "#0A66C2",
     },
     {
-      icon: SiX, // Replaces Twitter
+      icon: SiX, 
       href: "https://x.com/BrianCheru3",
       label: "X",
-      color: "#ffffff", // or "#1d9bf0" if you want X Blue
+      color: "#ffffff", 
     },
   ];
 
