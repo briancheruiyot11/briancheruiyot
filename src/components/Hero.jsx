@@ -46,22 +46,27 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.5 }}
             className="mt-8 flex justify-center lg:justify-center gap-6"
           >
-            <a
+            <motion.a
               href="https://github.com/briancheruiyot11"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-whitesmoke-400 hover:text-purple-500 transition text-2xl cursor-pointer"
+              whileHover={{ scale: 1.1, y: -5 }}
+              whileTap={{ scale: 0.95 }}
+              className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500/20 transition-all duration-300 cursor-pointer"
             >
-              <Github />
-            </a>
-            <a
+              <Github className="w-6 h-6" style={{ color: "#ffffff" }} />
+            </motion.a>
+
+            <motion.a
               href="https://www.linkedin.com/in/brian-cheruiyot-360644323/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-400 hover:text-purple-500 transition text-2xl cursor-pointer"
+              whileHover={{ scale: 1.1, y: -5 }}
+              whileTap={{ scale: 0.95 }}
+              className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500/20 transition-all duration-300 cursor-pointer"
             >
-              <Linkedin />
-            </a>
+              <Linkedin className="w-6 h-6" style={{ color: "#0A66C2" }} />
+            </motion.a>
           </motion.div>
 
           {/* CTA Buttons */}
@@ -71,7 +76,6 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.6 }}
             className="mt-8 flex flex-row flex-wrap gap-2 sm:gap-4 items-center justify-center"
           >
-            {/* View Projects */}
             <Link href="#projects">
               <button className="flex items-center justify-center gap-2 w-24 sm:w-40 px-3 py-2 rounded-full border-2 border-blue-500 text-blue-500 text-sm sm:text-base font-medium hover:bg-blue-500 hover:text-white transition shadow-md cursor-pointer">
                 <FolderOpen size={16} />
@@ -79,7 +83,6 @@ export default function Hero() {
               </button>
             </Link>
 
-            {/* Contact Me */}
             <Link href="#contact">
               <button className="flex items-center justify-center gap-2 w-24 sm:w-40 px-3 py-2 rounded-full border-2 border-blue-500 text-blue-500 text-sm sm:text-base font-medium hover:bg-blue-500 hover:text-white transition shadow-md cursor-pointer">
                 <Mail size={16} />
@@ -87,7 +90,6 @@ export default function Hero() {
               </button>
             </Link>
 
-            {/* Resume Download */}
             <a href="/resume.pdf" download>
               <button className="flex items-center justify-center gap-2 w-24 sm:w-40 px-3 py-2 rounded-full border-2 border-blue-500 text-blue-500 text-sm sm:text-base font-medium hover:bg-blue-500 hover:text-white transition shadow-md cursor-pointer">
                 <Download size={16} />

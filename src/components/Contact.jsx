@@ -4,6 +4,8 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Mail, Phone, MapPin, Github, Linkedin, Twitter } from 'lucide-react';
 import emailjs from '@emailjs/browser';
+import { SiX } from "react-icons/si"; // X icon
+
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -79,7 +81,7 @@ export default function Contact() {
   const socialLinks = [
     { icon: Github, name: 'GitHub', href: 'https://github.com/briancheruiyot11', color: '#ffffff' },
     { icon: Linkedin, name: 'LinkedIn', href: 'https://www.linkedin.com/in/brian-cheruiyot-360644323/', color: '#0077b5' },
-    { icon: Twitter, name: 'Twitter', href: 'https://x.com/BrianCheru3', color: '#1da1f2' },
+    { icon: SiX, name: 'X', href: 'https://x.com/BrianCheru3', color: "#ffffff" },
   ];
 
   return (

@@ -1,6 +1,9 @@
 "use client";
 
 import { Github, Linkedin, Twitter, Heart } from "lucide-react";
+import { motion } from "framer-motion";
+import { SiX } from "react-icons/si"; // X icon
+import { FaHeart } from "react-icons/fa";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,19 +13,19 @@ export default function Footer() {
       icon: Github,
       href: "https://github.com/briancheruiyot11",
       label: "GitHub",
-      color: "text-white-800 hover:text-purple-400",
+      color: "#ffffff",
     },
     {
       icon: Linkedin,
       href: "https://www.linkedin.com/in/brian-cheruiyot-360644323/",
       label: "LinkedIn",
-      color: "text-[#0A66C2] hover:text-purple-400",
+      color: "#0A66C2",
     },
     {
-      icon: Twitter,
+      icon: SiX, // Replaces Twitter
       href: "https://x.com/BrianCheru3",
-      label: "Twitter",
-      color: "text-[#1DA1F2] hover:text-purple-400",
+      label: "X",
+      color: "#ffffff", // or "#1d9bf0" if you want X Blue
     },
   ];
 
@@ -32,7 +35,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Brand */}
           <div className="space-y-4">
-            <h3 className="text-2xl font-bold glow-text">Brian Cheruiyot</h3>
+            <h3 className="text-2xl font-bold text-white glow-text">
+              Brian Cheruiyot
+            </h3>
             <p className="text-gray-400 max-w-md">
               Software Developer crafting beautiful experiences with modern
               technologies and design.
@@ -43,7 +48,6 @@ export default function Footer() {
           <div className="space-y-4">
             <h4 className="text-lg font-semibold text-white">Quick Links</h4>
             <div className="space-y-2">
-              {/* Home link */}
               <button
                 onClick={() => {
                   const element = document.getElementById("hero");
@@ -53,7 +57,6 @@ export default function Footer() {
               >
                 Home
               </button>
-
               {["About", "Projects", "Contact"].map((link) => (
                 <button
                   key={link}
@@ -70,31 +73,35 @@ export default function Footer() {
           </div>
 
           {/* Social Links */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-white">Connect</h4>
+          <div className="glow-border p-8">
+            {/* Reverted title */}
+            <h3 className="text-xl font-bold text-white mb-6">Connect</h3>
             <div className="flex space-x-4">
-              {socialLinks.map(({ icon: Icon, href, label, color }) => (
-                <a
+              {socialLinks.map(({ icon: Icon, label, href, color }) => (
+                <motion.a
                   key={label}
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500/20 transition-colors group cursor-pointer"
+                  whileHover={{ scale: 1.1, y: -5 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500/20 transition-all duration-300 cursor-pointer"
                 >
-                  <Icon size={20} className={color} />
-                </a>
+                  <Icon className="w-6 h-6" style={{ color }} />
+                </motion.a>
               ))}
             </div>
           </div>
         </div>
 
+        {/* Footer Bottom */}
         <div className="border-t border-white/10 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-blue-400 text-sm">
             © {currentYear} Brian Cheruiyot. All rights reserved.
           </p>
           <p className="text-gray-400 text-sm flex items-center mt-4 md:mt-0">
-            Made with <Heart size={16} className="mx-1 text-red-700" /> and lots
-            of coffee
+            Made with <FaHeart className="mx-1 text-red-900" /> and lots of
+            coffee
           </p>
         </div>
       </div>
