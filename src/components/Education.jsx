@@ -110,7 +110,7 @@ export default function Education() {
                   {school.isCertificateBlock && (
                     <button
                       onClick={() => toggleCertificates(school.id)}
-                      className="ml-3 p-2 rounded-full border border-purple-400 bg-purple-700/30 hover:bg-purple-600 transition flex items-center justify-center w-9 h-9 cursor-pointer"
+                      className="ml-3 p-2 rounded-full border border-purple-400 bg-purple-700/30 hover:bg-purple-600 transition flex items-center justify-center w-9 h-9 cursor-pointer block"
                       title="Show certificates"
                     >
                       {openId === school.id ? (
@@ -143,7 +143,7 @@ export default function Education() {
                           rel="noopener noreferrer"
                           whileHover={{ scale: 1.05 }}
                           whileTap={{ scale: 0.97 }}
-                          className="p-4 rounded-xl bg-gradient-to-br from-purple-700/40 to-blue-600/30 border border-purple-500/30 shadow-md hover:shadow-purple-400/40 transition-all flex items-center gap-3"
+                          className="p-4 rounded-xl bg-gradient-to-br from-purple-700/40 to-blue-600/30 border border-purple-500/30 shadow-md hover:shadow-purple-400/40 transition-all flex items-center gap-3 cursor-pointer"
                         >
                           <FileText className="w-6 h-6 text-purple-300" />
                           <span className="text-sm text-gray-100 font-medium">
