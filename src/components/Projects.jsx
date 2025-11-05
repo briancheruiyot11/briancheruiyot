@@ -86,6 +86,16 @@ export default function Projects() {
       tech: ['Python', 'MySql', 'Backend'],
       image: '/images/skillmatching.jpg',
     },
+
+    {
+      id: 10,
+      title: 'Jambo-Kenya',
+      description: 'A travel blog showcasing the beauty and culture of Kenya.',
+      category: 'Kenya Travel Website',
+      tech: ['HTML', 'CSS', 'JavaScript'],
+      demo: 'https://briancheruiyot11.github.io/Jambo-Kenya/',
+      image: '/images/jambokenya.png',
+    }
   ];
 
   return (
