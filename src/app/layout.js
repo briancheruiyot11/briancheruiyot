@@ -16,6 +16,11 @@ export const metadata = {
     apple: "/apple-touch-icon.png",
     other: [
       { rel: "icon", url: "/favicon-96x96.png", sizes: "96x96" },
+      { rel: "icon", url: "/favicon-32x32.png", sizes: "32x32" },
+      { rel: "icon", url: "/favicon-16x16.png", sizes: "16x16" },
+      { rel: "apple-touch-icon", url: "/apple-touch-icon.png", sizes: "180x180" },
+      { rel: "mask-icon", url: "/safari-pinned-tab.svg", color: "#6d28d9" },
+      { rel: "shortcut icon", url: "/favicon.ico" },
       { rel: "icon", url: "/favicon.svg", type: "image/svg+xml" },
     ],
   },
