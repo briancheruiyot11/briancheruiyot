@@ -90,7 +90,12 @@ export default function Hero() {
               </button>
             </Link>
 
-            <a href="/Briancheruiyot-Resume.pdf" download>
+            <a
+              href="/Briancheruiyot-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center"
+            >
               <button className="flex items-center justify-center gap-2 w-24 sm:w-40 px-3 py-2 rounded-full border-2 border-blue-500 text-blue-500 text-sm sm:text-base font-medium hover:bg-blue-500 hover:text-white transition shadow-md cursor-pointer">
                 <Download size={16} />
                 Resume
