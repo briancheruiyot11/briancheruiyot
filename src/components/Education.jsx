@@ -17,7 +17,7 @@ export default function Education() {
       id: 1,
       degree: "Software Engineering",
       school: "Moringa School",
-      year: "2025 - Ongoing",
+      year: "May 2025 - Nov 2025",
       details:
         "Focused on software engineering, web development, and building real-world applications with modern technologies.",
     },
@@ -25,7 +25,7 @@ export default function Education() {
       id: 1.5,
       degree: "Professional Certifications (7)",
       school: "AMI (Business)",
-      year: "2025 - Ongoing",
+      year: "May 2025 - Nov 2025",
       details:
         "Earned professional certifications in business, leadership, and AI skills development.",
       certificates: [
