@@ -112,7 +112,7 @@ export default function About() {
             <div className="glow-border p-8">
               <h3 className="text-2xl font-bold text-white mb-4">Hello, I'm Brian</h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                A passionate Software developer with 2+ years of experience
+                A passionate Software developer with experience
                 creating beautiful, performant applications. I specialize in
                 full-stack web development using modern technologies and love
                 turning complex problems into simple, elegant solutions.
