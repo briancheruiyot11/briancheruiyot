@@ -25,7 +25,7 @@ export default function Education() {
       id: 1.5,
       degree: "Professional Certifications (7)",
       school: "AMI (Business)",
-      year: "May 2025 - Nov 2025",
+      year: "June 2025 - Nov 2025",
       details:
         "Earned professional certifications in business, leadership, and AI skills development.",
       certificates: [
