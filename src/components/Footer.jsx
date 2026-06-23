@@ -22,10 +22,10 @@ export default function Footer() {
       color: "#0A66C2",
     },
     {
-      icon: SiX, 
+      icon: SiX,
       href: "https://x.com/BrianCheru3",
       label: "X",
-      color: "#ffffff", 
+      color: "#ffffff",
     },
   ];
 
@@ -98,10 +98,6 @@ export default function Footer() {
         <div className="border-t border-white/10 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-blue-400 text-sm">
             © {currentYear} Brian Cheruiyot. All rights reserved.
-          </p>
-          <p className="text-gray-400 text-sm flex items-center mt-4 md:mt-0">
-            Made with <FaHeart className="mx-1 text-red-900" /> and lots of
-            coffee
           </p>
         </div>
       </div>
